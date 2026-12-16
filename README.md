@@ -67,5 +67,9 @@ I'm a Python developer interested in reverse engineering, game porting, artifici
 </div>
 
 <p align="center">
-  <img src="./assets/retro-battle.svg" width="480" height="432" alt="ALEXISPHER vs. ERROR — retro Pokémon battle" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/retro-battle-dark.gif" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/retro-battle-light.gif" />
+    <img src="./assets/retro-battle-dark.gif" width="480" height="432" alt="ALEXISPHER vs. ERROR — animated retro Pokémon battle" />
+  </picture>
 </p>
