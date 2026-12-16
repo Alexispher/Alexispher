@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="140" viewBox="0 0 800 140" role="img" aria-label="3D contribution calendar awaiting first workflow run">
+  <rect x="1" y="1" width="798" height="138" rx="9" fill="#1a1b26" stroke="#414868"/>
+  <g font-family="Arial,sans-serif" text-anchor="middle">
+    <text x="400" y="58" fill="#bb9af7" font-size="21" font-weight="bold">3D Contribution Calendar</text>
+    <text x="400" y="86" fill="#a9b1d6" font-size="14">Awaiting the first GitHub Actions run.</text>
+  </g>
+</svg>
