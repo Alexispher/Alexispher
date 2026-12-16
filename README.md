@@ -9,9 +9,6 @@ I build software for hardware that wasn't designed to run it.
 <table>
 <tr>
 <td align="center" width="170">
-<a href="https://github.com/Alexispher"><img src="https://avatars.githubusercontent.com/u/202412976?v=4" width="100" height="100" alt="GitHub profile picture" /></a>
-</td>
-<td align="center" width="170">
 <a href="https://www.reddit.com/user/SAMESOUSEI/"><img src="https://styles.redditmedia.com/t5_kullzx/styles/profileIcon_s7hcexqqot0i1.jpg?frame=1&amp;auto=webp&amp;crop=256%3A256%2Csmart&amp;s=5a099b3edc14ed1edb8d169ff7577bebdd467095" width="100" height="100" alt="Reddit profile picture" /></a>
 </td>
 <td align="center" width="170">
@@ -19,9 +16,8 @@ I build software for hardware that wasn't designed to run it.
 </td>
 </tr>
 <tr>
-<td align="center"><a href="https://github.com/Alexispher"><b>GitHub</b></a><br/>Alexispher</td>
-<td align="center"><a href="https://www.reddit.com/user/SAMESOUSEI/"><b>Reddit</b></a><br/>u/SAMESOUSEI</td>
-<td align="center"><a href="https://x.com/alexkosupure"><b>X / Twitter</b></a><br/>@alexkosupure</td>
+<td align="center"><a href="https://www.reddit.com/user/SAMESOUSEI/"><b>u/SAMESOUSEI</b></a><br/><a href="https://www.reddit.com/user/SAMESOUSEI/"><img src="https://cdn.simpleicons.org/reddit/FF4500" width="28" height="28" alt="Reddit" /></a></td>
+<td align="center"><a href="https://x.com/alexkosupure"><b>@alexkosupure</b></a><br/><a href="https://x.com/alexkosupure"><img src="https://img.shields.io/badge/%20-000000?style=flat-square&amp;logo=x&amp;logoColor=white" width="28" height="28" alt="X" /></a></td>
 </tr>
 </table>
 
