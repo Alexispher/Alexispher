@@ -6,6 +6,8 @@
 
 I build software for hardware that wasn't designed to run it.
 
+<a href="https://www.reddit.com/user/SAMESOUSEI/"><img src="https://styles.redditmedia.com/t5_kullzx/styles/profileIcon_s7hcexqqot0i1.jpg?frame=1&amp;auto=webp&amp;crop=256%3A256%2Csmart&amp;s=5a099b3edc14ed1edb8d169ff7577bebdd467095" width="100" height="100" alt="SAMESOUSEI Reddit profile picture" /></a>
+
 [![Reddit](https://img.shields.io/badge/Reddit-SAMESOUSEI-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/user/SAMESOUSEI/)
 [![X](https://img.shields.io/badge/X-@alexkosupure-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/alexkosupure)
 [![GitHub](https://img.shields.io/badge/GitHub-Alexispher-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Alexispher)
@@ -16,7 +18,7 @@ I build software for hardware that wasn't designed to run it.
 
 ## About me
 
-I'm a Python developer from Brazil interested in reverse engineering, game porting, artificial intelligence, and low-level software development. Most of my work revolves around pushing the limits of the Nintendo 3DS and building tools that make experimental ideas possible.
+I'm a Python developer interested in reverse engineering, game porting, artificial intelligence, and low-level software development. Most of my work revolves around pushing the limits of the Nintendo 3DS and building tools that make experimental ideas possible.
 
 ## Selected projects
 
@@ -62,6 +64,6 @@ I'm a Python developer from Brazil interested in reverse engineering, game porti
 
 <div align="center">
 
-<sub>Brazil · Open source · Nintendo 3DS</sub>
+<sub>Open source · Nintendo 3DS</sub>
 
 </div>
