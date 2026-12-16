@@ -15,7 +15,7 @@ I build software for hardware that wasn't designed to run it.
 <a href="https://www.reddit.com/user/SAMESOUSEI/"><img src="https://styles.redditmedia.com/t5_kullzx/styles/profileIcon_s7hcexqqot0i1.jpg?frame=1&amp;auto=webp&amp;crop=256%3A256%2Csmart&amp;s=5a099b3edc14ed1edb8d169ff7577bebdd467095" width="100" height="100" alt="Reddit profile picture" /></a>
 </td>
 <td align="center" width="170">
-<a href="https://x.com/alexkosupure/photo"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="X logo — view profile photo" /></a>
+<a href="https://x.com/alexkosupure/photo"><img src="https://pbs.twimg.com/profile_images/2133203200014495745/B0rNnOPO.png" width="100" height="100" alt="X profile picture" /></a>
 </td>
 </tr>
 <tr>
