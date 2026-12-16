@@ -65,3 +65,7 @@ I'm a Python developer interested in reverse engineering, game porting, artifici
 <sub>Open source · Nintendo 3DS</sub>
 
 </div>
+
+<p align="center">
+  <img src="./assets/retro-battle.svg" width="480" height="432" alt="ALEXISPHER vs. ERROR — retro Pokémon battle" />
+</p>
