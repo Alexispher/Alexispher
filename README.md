@@ -1,16 +1,67 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Alexispher/Alexispher** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Alexispher
 
-Here are some ideas to get you started:
+**Python Engineer · Homebrew Developer · Open-Source Research**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I build software for hardware that wasn't designed to run it.
+
+[![Reddit](https://img.shields.io/badge/Reddit-SAMESOUSEI-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/user/SAMESOUSEI/)
+[![X](https://img.shields.io/badge/X-@alexkosupure-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/alexkosupure)
+[![GitHub](https://img.shields.io/badge/GitHub-Alexispher-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Alexispher)
+
+</div>
+
+---
+
+## About me
+
+I'm a Python developer from Brazil interested in reverse engineering, game porting, artificial intelligence, and low-level software development. Most of my work revolves around pushing the limits of the Nintendo 3DS and building tools that make experimental ideas possible.
+
+## Selected projects
+
+| Project | Description |
+| :--- | :--- |
+| **[PocketPort Anything (PPA)](https://github.com/Alexispher/pocketport-anything)** | An open-source, AI-assisted research and engineering framework for investigating and adapting games to the Nintendo 3DS. |
+| **[OpenVIII-3DS](https://github.com/Alexispher/OpenVIII-3DS)** | An experimental native port of Final Fantasy VIII for the Nintendo 3DS, built around OpenVIII. |
+| **[Where's My Ring? (WMR)](https://github.com/Alexispher/WMR)** | An experimental AI-assisted visual search methodology for finding lost rings in photographs. |
+| **PocketAgent 3DS (PA3DS)** | A native AI-agent experiment for the Nintendo 3DS, written in C with devkitARM and libctru. In development. |
+
+[![PocketPort stars](https://img.shields.io/github/stars/Alexispher/pocketport-anything?style=flat-square&label=PPA%20stars&color=c4a7e7)](https://github.com/Alexispher/pocketport-anything/stargazers)
+[![PocketPort forks](https://img.shields.io/github/forks/Alexispher/pocketport-anything?style=flat-square&label=PPA%20forks&color=9ccfd8)](https://github.com/Alexispher/pocketport-anything/forks)
+
+## Tools & technologies
+
+<div align="center">
+
+[![Python, C, Git, GitHub, GitHub Actions and PowerShell](https://skillicons.dev/icons?i=py,c,git,github,githubactions,powershell&theme=dark)](https://github.com/Alexispher?tab=repositories)
+
+![Nintendo 3DS](https://img.shields.io/badge/Nintendo%203DS-Homebrew-8b5cf6?style=flat-square&logo=nintendo&logoColor=white)
+![devkitARM](https://img.shields.io/badge/devkitARM-ARM11-30363d?style=flat-square)
+![libctru](https://img.shields.io/badge/libctru-Native%20Development-30363d?style=flat-square)
+![AI-assisted development](https://img.shields.io/badge/AI--assisted%20development-30363d?style=flat-square)
+
+</div>
+
+## GitHub activity
+
+<div align="center">
+
+<img width="98%" alt="3D GitHub contribution calendar" src="./profile-3d-contrib/profile-night-rainbow.svg" />
+
+<a href="https://github.com/Alexispher?tab=overview">
+  <img width="98%" alt="GitHub contribution history" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Alexispher&amp;theme=tokyonight" />
+</a>
+
+<img width="48%" alt="GitHub statistics" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Alexispher&amp;theme=tokyonight" />
+<img width="48%" alt="Languages used across public repositories" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Alexispher&amp;theme=tokyonight" />
+
+</div>
+
+---
+
+<div align="center">
+
+<sub>Brazil · Open source · Nintendo 3DS</sub>
+
+</div>
