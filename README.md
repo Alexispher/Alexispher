@@ -6,6 +6,8 @@
 
 I build software for hardware that wasn't designed to run it.
 
+<a href="https://github.com/Alexispher"><img src="https://avatars.githubusercontent.com/u/202412976?v=4" width="100" height="100" alt="Alexispher GitHub profile picture" /></a>
+&nbsp;
 <a href="https://www.reddit.com/user/SAMESOUSEI/"><img src="https://styles.redditmedia.com/t5_kullzx/styles/profileIcon_s7hcexqqot0i1.jpg?frame=1&amp;auto=webp&amp;crop=256%3A256%2Csmart&amp;s=5a099b3edc14ed1edb8d169ff7577bebdd467095" width="100" height="100" alt="SAMESOUSEI Reddit profile picture" /></a>
 
 [![Reddit](https://img.shields.io/badge/Reddit-SAMESOUSEI-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/user/SAMESOUSEI/)
