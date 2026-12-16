@@ -7,9 +7,13 @@
 I build software for hardware that wasn't designed to run it.
 
 <p align="center">
-<a href="https://www.reddit.com/user/SAMESOUSEI/"><img src="./assets/reddit-card.svg" width="132" height="184" alt="Reddit — u/SAMESOUSEI" /></a>
+<a href="https://www.reddit.com/user/SAMESOUSEI/"><img src="https://styles.redditmedia.com/t5_kullzx/styles/profileIcon_s7hcexqqot0i1.jpg?frame=1&amp;auto=webp&amp;crop=256%3A256%2Csmart&amp;s=5a099b3edc14ed1edb8d169ff7577bebdd467095" width="144" height="144" alt="Reddit profile picture" /></a>
 &nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://x.com/alexkosupure"><img src="./assets/x-card.svg" width="132" height="184" alt="X — @alexkosupure" /></a>
+<a href="https://x.com/alexkosupure"><img src="https://pbs.twimg.com/profile_images/2133203200014495745/B0rNnOPO.png" width="144" height="144" alt="X profile picture" /></a>
+<br/>
+<a href="https://www.reddit.com/user/SAMESOUSEI/"><img src="./assets/reddit-base.svg" width="144" height="54" alt="Reddit — u/SAMESOUSEI" /></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://x.com/alexkosupure"><img src="./assets/x-base.svg" width="144" height="54" alt="X — @alexkosupure" /></a>
 </p>
 
 </div>
