@@ -58,8 +58,6 @@ I'm a Python developer interested in reverse engineering, game porting, artifici
 
 <div align="center">
 
-<img width="98%" alt="3D GitHub contribution calendar" src="./profile-3d-contrib/profile-night-rainbow.svg" />
-
 <a href="https://github.com/Alexispher?tab=overview">
   <img width="98%" alt="GitHub contribution history" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Alexispher&amp;theme=tokyonight" />
 </a>
