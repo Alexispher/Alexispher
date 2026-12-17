@@ -31,8 +31,7 @@ I'm a Python developer interested in reverse engineering, game porting, artifici
 
 [![PocketPort stars](https://img.shields.io/github/stars/Alexispher/pocketport-anything?style=flat-square&label=PPA%20stars&color=c4a7e7)](https://github.com/Alexispher/pocketport-anything/stargazers)
 [![PocketPort forks](https://img.shields.io/github/forks/Alexispher/pocketport-anything?style=flat-square&label=PPA%20forks&color=9ccfd8)](https://github.com/Alexispher/pocketport-anything/forks)
-[![PPA recorded clones](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FAlexispher%2FAlexispher%2Fmain%2Fassets%2Fppa-clones.json&query=%24.recorded_clones&style=flat-square&label=PPA%20recorded%20clones&color=a3be8c)](https://github.com/Alexispher/Alexispher/blob/main/assets/ppa-clones.json)
-[![PPA clones (14d)](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FAlexispher%2FAlexispher%2Fmain%2Fassets%2Fppa-clones.json&query=%24.clones_14d&style=flat-square&label=PPA%20clones%20(14d)&color=ebbcba)](https://github.com/Alexispher/Alexispher/blob/main/assets/ppa-clones.json)
+[![PPA total recorded clones](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FAlexispher%2FAlexispher%2Fmain%2Fassets%2Fppa-clones.json&query=%24.recorded_clones&style=flat-square&label=PPA%20total%20clones&color=a3be8c)](https://github.com/Alexispher/Alexispher/blob/main/assets/ppa-clones.json)
 
 <sub>Clone statistics are aggregated GitHub traffic counts, not unique installs. Recorded history begins with the first successful collection.</sub>
 
