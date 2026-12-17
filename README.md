@@ -31,7 +31,6 @@ I'm a Python developer interested in reverse engineering, game porting, artifici
 
 [![PocketPort stars](https://img.shields.io/github/stars/Alexispher/pocketport-anything?style=flat-square&label=PPA%20stars&color=c4a7e7)](https://github.com/Alexispher/pocketport-anything/stargazers)
 [![PocketPort forks](https://img.shields.io/github/forks/Alexispher/pocketport-anything?style=flat-square&label=PPA%20forks&color=9ccfd8)](https://github.com/Alexispher/pocketport-anything/forks)
-[![PocketPort release downloads](https://img.shields.io/github/downloads/Alexispher/pocketport-anything/total?style=flat-square&label=PPA%20downloads&color=a3be8c)](https://github.com/Alexispher/pocketport-anything/releases)
 
 ## Tools & technologies
 
